@@ -1,0 +1,17 @@
+.iniciar-container {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.subtitulo {
+  margin-bottom: 30px;
+  color: #555;
+  font-weight: 400;
+}
+
+/* Estilo personalizado para el botón */
+.btn-custom {
+  background-color: #be1b1c !important;
+  color: white !important;
+  font-weight: bold;
+}

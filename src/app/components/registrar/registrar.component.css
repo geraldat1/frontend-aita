@@ -1,0 +1,29 @@
+.registrar-container {
+  max-width: 400px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+.dni-input {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.keypad {
+  display: grid;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.key-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.action-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
